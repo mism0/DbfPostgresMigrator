@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DbfPostgresMigrator")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1d1617f396c3831d1788e6c01d49af18e0d9256a")]
 [assembly: System.Reflection.AssemblyProductAttribute("DbfPostgresMigrator")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DbfPostgresMigrator")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

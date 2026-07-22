@@ -26,3 +26,4 @@ C:\Users\mtsabile\Desktop\Projects\Visual Studio\DbfPostgresMigrator\DbfPostgres
 C:\Users\mtsabile\Desktop\Projects\Visual Studio\DbfPostgresMigrator\DbfPostgresMigrator\bin\Debug\net10.0-windows\Microsoft.Extensions.Primitives.dll
 C:\Users\mtsabile\Desktop\Projects\Visual Studio\DbfPostgresMigrator\DbfPostgresMigrator\bin\Debug\net10.0-windows\Superpower.dll
 C:\Users\mtsabile\Desktop\Projects\Visual Studio\DbfPostgresMigrator\DbfPostgresMigrator\bin\Debug\net10.0-windows\.env
+C:\Users\mtsabile\Desktop\Projects\Visual Studio\DbfPostgresMigrator\DbfPostgresMigrator\obj\Debug\net10.0-windows\DbfPostgresMigrator.sourcelink.json

@@ -32,8 +32,6 @@
             txtDbfFile = new TextBox();
             btnBrowse = new Button();
             dgvFields = new DataGridView();
-            label2 = new Label();
-            txtConnectionString = new TextBox();
             label3 = new Label();
             txtTableName = new TextBox();
             btnTestConnection = new Button();
@@ -80,22 +78,6 @@
             dgvFields.Size = new Size(690, 150);
             dgvFields.TabIndex = 3;
             // 
-            // label2
-            // 
-            label2.AutoSize = true;
-            label2.Location = new Point(74, 308);
-            label2.Name = "label2";
-            label2.Size = new Size(106, 15);
-            label2.TabIndex = 4;
-            label2.Text = "Connection String:";
-            // 
-            // txtConnectionString
-            // 
-            txtConnectionString.Location = new Point(74, 326);
-            txtConnectionString.Name = "txtConnectionString";
-            txtConnectionString.Size = new Size(596, 23);
-            txtConnectionString.TabIndex = 5;
-            // 
             // label3
             // 
             label3.AutoSize = true;
@@ -114,9 +96,9 @@
             // 
             // btnTestConnection
             // 
-            btnTestConnection.Location = new Point(90, 426);
+            btnTestConnection.Location = new Point(123, 426);
             btnTestConnection.Name = "btnTestConnection";
-            btnTestConnection.Size = new Size(174, 23);
+            btnTestConnection.Size = new Size(117, 23);
             btnTestConnection.TabIndex = 8;
             btnTestConnection.Text = "Test Connection";
             btnTestConnection.UseVisualStyleBackColor = true;
@@ -134,15 +116,15 @@
             // 
             // progressBar1
             // 
-            progressBar1.Location = new Point(90, 466);
+            progressBar1.Location = new Point(74, 466);
             progressBar1.Name = "progressBar1";
-            progressBar1.Size = new Size(673, 23);
+            progressBar1.Size = new Size(652, 23);
             progressBar1.TabIndex = 10;
             // 
             // label4
             // 
             label4.AutoSize = true;
-            label4.Location = new Point(90, 505);
+            label4.Location = new Point(74, 505);
             label4.Name = "label4";
             label4.Size = new Size(30, 15);
             label4.TabIndex = 11;
@@ -150,7 +132,7 @@
             // 
             // txtLog
             // 
-            txtLog.Location = new Point(90, 523);
+            txtLog.Location = new Point(74, 523);
             txtLog.Multiline = true;
             txtLog.Name = "txtLog";
             txtLog.Size = new Size(229, 23);
@@ -177,7 +159,7 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 683);
+            ClientSize = new Size(800, 730);
             Controls.Add(cmbMigrationMode);
             Controls.Add(label5);
             Controls.Add(txtLog);
@@ -187,8 +169,6 @@
             Controls.Add(btnTestConnection);
             Controls.Add(txtTableName);
             Controls.Add(label3);
-            Controls.Add(txtConnectionString);
-            Controls.Add(label2);
             Controls.Add(dgvFields);
             Controls.Add(btnBrowse);
             Controls.Add(txtDbfFile);
@@ -207,8 +187,6 @@
         private TextBox txtDbfFile;
         private Button btnBrowse;
         private DataGridView dgvFields;
-        private Label label2;
-        private TextBox txtConnectionString;
         private Label label3;
         private TextBox txtTableName;
         private Button btnTestConnection;

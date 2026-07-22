@@ -261,6 +261,10 @@ public partial class Form1 : Form
 
             txtLog.Clear();
 
+            txtLog.Multiline = true;
+            txtLog.ScrollBars = ScrollBars.Vertical;
+            txtLog.Height = 100;
+
             txtLog.AppendText(
                 "Preparing PostgreSQL table...\r\n");
 
@@ -299,6 +303,8 @@ public partial class Form1 : Form
                         txtTableName.Text.Trim(),
                         _fields,
                         progress);
+
+            progressBar1.Value = 100;
 
             txtLog.AppendText(
                 "\r\nMigration completed!\r\n");
@@ -355,6 +361,31 @@ public partial class Form1 : Form
         {
             btnConvert.Enabled = true;
         }
+    }
+
+    private void AddLog(string message)
+    {
+        var lines = txtLog
+            .Lines
+            .ToList();
+
+        lines.Add(message);
+
+        // Keep only the latest 5 lines
+        if (lines.Count > 5)
+        {
+            lines = lines
+                .Skip(lines.Count - 5)
+                .ToList();
+        }
+
+        txtLog.Lines = lines.ToArray();
+
+        // Automatically scroll to bottom
+        txtLog.SelectionStart =
+            txtLog.Text.Length;
+
+        txtLog.ScrollToCaret();
     }
 }
 

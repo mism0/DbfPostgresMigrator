@@ -171,6 +171,8 @@ public class MigrationService
         await importer.CompleteAsync(
             cancellationToken);
 
+        progress?.Report(100);
+
         return result;
     }
 
